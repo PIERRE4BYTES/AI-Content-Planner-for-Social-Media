@@ -1,5 +1,3 @@
-# AI-Content-Planner-for-Social-Media
-AI Content Planner for Social Media 
 # AI Content Planner for Social Media
 
 An AI-powered content planner to generate social media captions, reel ideas, and hashtags using Google Gemini generative AI.  
@@ -43,5 +41,5 @@ This project combines a Node.js + Express backend, MongoDB for scheduling data, 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/ai-content-planner.git
-cd ai-content-planner
+git clone https://github.com/PIERRE4BYTES/AI-Content-Planner-for-Social-Media.git
+cd AI-Content-Planner-for-Social-Media
